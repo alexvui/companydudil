@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Settings locales Claude (les agents/skills/commands sont versionnés, mais les settings locales ne le sont pas)
+.claude/settings.local.json
+
+# Rapports générés (contiennent souvent des données société non publiables)
+reports/*.md
+!reports/.gitkeep
